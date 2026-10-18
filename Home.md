@@ -1,4 +1,4 @@
-# Technical reference of 40% PC keyboard Yonju / 40% PCキーボードYonjuの技術資料
+# Technical reference of PC keyboard Yonju / PCキーボード Yonju の技術資料
 
 ## Assembly instruction / 組立説明書
 
