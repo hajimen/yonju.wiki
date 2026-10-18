@@ -12,4 +12,4 @@
 - [Source code / ソースコード](https://github.com/hajimen/nanaju-vial-qmk/tree/yonju)
 
 - Explanation of the firmware
-- [ファームウェアの解説](https://github.com/hajimen/yonju/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E8%A7%A3%E8%AA%AC)]
+- [ファームウェアの解説](https://github.com/hajimen/yonju/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E8%A7%A3%E8%AA%AC)
