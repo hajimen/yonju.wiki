@@ -13,3 +13,7 @@
 
 - Explanation of the firmware
 - [ファームウェアの解説](https://github.com/hajimen/yonju/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2%E3%81%AE%E8%A7%A3%E8%AA%AC)
+
+## Layout diagram / 配列図
+
+<img width="1000" height="321" alt="Layout diagram" src="https://github.com/user-attachments/assets/4b6d318f-a4b4-431c-af6e-0cf76a7339ca" />
