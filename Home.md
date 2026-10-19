@@ -16,4 +16,4 @@
 
 ## Layout diagram / 配列図
 
-<img width="1000" height="321" alt="Layout diagram" src="https://github.com/user-attachments/assets/4b6d318f-a4b4-431c-af6e-0cf76a7339ca" />
+<img width="800" height="257" alt="ayout diagram" src="https://github.com/user-attachments/assets/82730df6-1450-4202-9a02-07ed871cc718" />
