@@ -7,7 +7,7 @@
 
 ## Firmware / ファームウェア
 
-- [Firmware itself / ファームウェア自体](https://github.com/hajimen/yonju/releases)
+- [Binary file / バイナリファイル](https://github.com/hajimen/yonju/releases)
 
 - [Source code / ソースコード](https://github.com/hajimen/nanaju-vial-qmk/tree/yonju)
 
