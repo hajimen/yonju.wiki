@@ -140,7 +140,7 @@ Assemble the bottom lid, the five beams (front, Z space, AZ, QA, back), and the 
 
 <img width="800" height="427" alt="Pre-assembly until beams: B" src="https://github.com/user-attachments/assets/ad3c2f97-5976-4eb1-864c-7e7af018e365" />
 
-Note that due to manufacturing tolerances, the boards may be tight when inserting them into each other. If this happens, use a utility knife to shave the edge of the part so it can be inserted all the way. Do not shave more than 0.1 mm. If it seems you need to shave more than that, something is wrong.
+Note that due to manufacturing tolerances, the boards may be tight when inserting them into each other. If this happens, use a utility knife to shave the edge of the board so it can be inserted all the way. Do not shave more than 0.1 mm. If it seems you need to shave more than that, something is wrong.
 
 ### Soldering: Up to the beams
 
