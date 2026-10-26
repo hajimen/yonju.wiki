@@ -1,4 +1,4 @@
-## Precautions during assembly
+## Precautions before assembly
 
 Before beginning assembly, please check the parts included in this kit against the “List of parts included in this kit” below to ensure that all parts are present.
 
