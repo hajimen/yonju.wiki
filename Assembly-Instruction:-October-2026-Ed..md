@@ -62,7 +62,7 @@ Each foot set includes:
 
 are included.
 
-## Optional parts
+## Parts sold separately
 
 ### Key switches
 
