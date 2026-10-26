@@ -26,7 +26,7 @@ The photo below shows the “Torino” model. If the model is unprinted, they ar
 
 <img width="800" height="800" alt="Foot Mount" src="https://github.com/user-attachments/assets/a300a062-9abd-4fd8-972c-241dd0459aa5" />
 
-### Stabilizer set (2 Sets)
+### Stabilizer set (2 sets)
 
 <img width="693" height="545" alt="gateron" src="https://github.com/user-attachments/assets/06c59c8b-fbb3-46e4-8b97-f6cf2baa800c" />
 
