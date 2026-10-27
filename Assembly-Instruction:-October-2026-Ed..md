@@ -202,7 +202,7 @@ Just as you did with the beams, solder the space lower board in place and secure
 
 Check for continuity between the test points on the space lower board and those on the bottom lid.
 
-Secure the A lower board in the same way as the space lower board, and check for continuity between the test point and the pads on the two walls.
+Secure the Z and A lower board in the same way as the space lower board, and check for continuity between the test point and the pads on the two walls.
 
 Next, secure the Q lower board in the same way and check for continuity between its test point and those of the other lower boards. To check continuity with the back beam, operate the unit as a keyboard. Insert key switches into all sockets, as shown in the photo below. They will not be securely fixed, but this is normal.
 
