@@ -278,9 +278,9 @@ Removing flux is not necessary for operation, but if you wish to do so for aesth
 
 The inner walls of the front foot mounts are marked with the letters “L” or “R.” The part marked “L” goes on the left side of the workpiece, and the part marked “R” goes on the right. Fit the two onto the workpiece as shown in the photo below.
 
-<img width="800" height="800" alt="Front foot mount L" src="https://github.com/user-attachments/assets/36003606-deff-4b1b-9bf0-6335f1039652" />
+<img width="800" height="681" alt="Front foot mount L" src="https://github.com/user-attachments/assets/9ffe96f6-9741-4b5e-8b7d-babe43df512b" />
 
-<img width="800" height="800" alt="Front foot mount R" src="https://github.com/user-attachments/assets/a6c92bde-7f3e-4e9c-98db-4b4a49f1d8d8" />
+<img width="800" height="737" alt="Front foot mount R" src="https://github.com/user-attachments/assets/e4b63cf2-b2db-474c-ac89-1b82d903edfa" />
 
 Mix the two components of the epoxy adhesive to prepare for bonding. Remove one of the front foot mounts. Apply adhesive to the outer walls on the front and back sides of the foot mount and to the corresponding surface of the beam. Reinsert the foot mount into the workpiece as shown in the photo. Bond the other foot mount in the same manner. Wipe off any excess adhesive with a tissue.
 
@@ -300,7 +300,7 @@ Please take out these parts from the foot set.
 
 Use these parts to attach the rubber foot to the workpiece as shown in the photo below. Use the 8 mm foot screw and washer for the rubber feet. Tighten the screws using only the minimum amount of force necessary to prevent the parts from wobbling. Tightening them with the same force used for ordinary household appliances will damage the plastic. Also, keep the number of times you attach and detach the parts to a minimum.
 
-<img width="800" height="800" alt="Installing the rubber foot" src="https://github.com/user-attachments/assets/54ecf141-40b7-4eaa-ac55-8efa2441b043" />
+<img width="800" height="619" alt="Installing the rubber foot" src="https://github.com/user-attachments/assets/436b248d-89e2-4c1d-8e2a-a690d82e0d99" />
 
 ### Installing the stabilizers
 
