@@ -298,7 +298,7 @@ To install the rubber foot, you will need the following items for each location:
 
 Please take out these parts from the foot set.
 
-Use these parts to attach the rubber foot to the workpiece as shown in the photo below. Use the 8 mm foot screw and washer for the rubber feet.
+Use these parts to attach the rubber foot to the workpiece as shown in the photo below. Use the 8 mm foot screw and washer for the rubber feet. Tighten the screws using only the minimum amount of force necessary to prevent the parts from wobbling. Tightening them with the same force used for ordinary household appliances will damage the plastic. Also, keep the number of times you attach and detach the parts to a minimum.
 
 <img width="800" height="800" alt="Installing the rubber foot" src="https://github.com/user-attachments/assets/54ecf141-40b7-4eaa-ac55-8efa2441b043" />
 
