@@ -6,7 +6,7 @@ Before beginning assembly, please check the parts included in this kit against t
 
 ### Bottom lid
 
-<img width="800" height="296" alt="Bottom Lid" src="https://github.com/user-attachments/assets/ba4d5bf1-863b-45da-95d2-21841225c4d0" />
+<img width="800" height="268" alt="Bottom Lid" src="https://github.com/user-attachments/assets/a309f31f-0864-463f-82a9-25b13c30bc72" />
 
 ### Board set
 
