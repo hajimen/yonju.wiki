@@ -37,9 +37,3 @@ Since Vial cannot be used with KVM switch firmware, mouse keys, NKRO, joystick b
 ## Joystick Buttons
 
 The joystick will not be recognized by macOS unless a dedicated USB endpoint is assigned to it. For this reason, `JOYSTICK_SHARED_EP` has been undefined in `keyboards/yonju/config.h`. Due to this change, the code for the USB HID report descriptor has been moved.
-
-## One-Shot Layer Key Behavior
-
-In QMK or vial-qmk, it can be problematic to activate a layer via a One-Shot Layer key when pressing an arrow key. This is because the One-Shot mode does not support the “hold down the key” action.
-
-Yonju’s firmware modifies this behavior, allowing you to hold down a key even in One Shot mode. When entering a shortcut using the Globe key on a Mac, press the Globe key in One Shot mode, then immediately press the corresponding Latin character.
