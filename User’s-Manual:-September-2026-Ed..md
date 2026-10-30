@@ -14,7 +14,7 @@ Connect the USB Type-C connector located at the back left of the device’s top 
 Please set the OS to the US keyboard layout.
 This device is compatible with both Mac and Windows. Depending on your OS, please interpret the legends on some keys as follows:
 
-<img width="533" height="411" alt="bottom-lid" src="https://github.com/user-attachments/assets/29fc61c4-ab52-4796-a931-31c66c37853e" />
+<img width="508" height="313" alt="bottom-lid" src="https://github.com/user-attachments/assets/a1b3230d-a6c7-4b0c-8a4c-01a4c974bd21" />
 
 The † and ‡ keys are for customizing.
 
