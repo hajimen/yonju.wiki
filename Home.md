@@ -20,7 +20,7 @@
 
 ## User’s manual / 取扱説明書
 
-- September 2026 Ed.
+- [September 2026 Ed.](https://github.com/hajimen/yonju/wiki/User%E2%80%99s-Manual:-September-2026-Ed.)
 - [2026年9月版](https://github.com/hajimen/yonju/wiki/%E5%8F%96%E6%89%B1%E8%AA%AC%E6%98%8E%E6%9B%B8-2026%E5%B9%B49%E6%9C%88%E7%89%88)
 
 
