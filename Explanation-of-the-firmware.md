@@ -10,7 +10,7 @@ Yonju’s firmware modifies this behavior, allowing you to hold down the key eve
 
 ## Support for the Mac's Do Not Disturb Key
 
-The code related to the Mac's Do Not Disturb key (Sleep Mode) does not exist in the original fork.
+The code related to the Mac's Do Not Disturb key does not exist in the original fork.
 
 In Yonju and Nanaju, I have modified the USB HID report descriptor in EXTRAKEY's System Control, mimicking the implementation of the Logitech MX KEYS MINI for Mac. There are also changes related to report generation and the addition of a new Usage (SYSTEM_DO_NOT_DISTURB). The internal QMK codename is `KC_SYSTEM_DO_NOT_DISTURB`, and the value is `0x00C4`. When assigning Do Not Disturb in Vial, please set the string to this value.
 
