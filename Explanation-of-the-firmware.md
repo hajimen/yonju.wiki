@@ -16,11 +16,11 @@ In Yonju and Nanaju, I have modified the USB HID report descriptor in EXTRAKEY's
 
 ## Support for the Mac Globe Key
 
-The Usage for the Mac Globe key is defined in the source code as `AC_NEXT_KEYBOARD_LAYOUT_SELECT`. However, since there is no corresponding internal code in QMK, we have added it with the name `KC_GLOBE` and the value `0x00C3`. When assigning the Globe key in Vial, please set the string to this value.
+The Usage for the Mac Globe key is defined in the source code as `AC_NEXT_KEYBOARD_LAYOUT_SELECT`. However, since there is no corresponding internal code in QMK, I have added it with the name `KC_GLOBE` and the value `0x00C3`. When assigning the Globe key in Vial, please set the string to this value.
 
 The Mac Globe key supports keyboard shortcuts such as Globe Key + H (Show Desktop). However, these shortcuts will not be recognized unless the USB endpoint used to report character keys is set to “Consumer Control.” Implementations that use the 6KRO (boot protocol) USB endpoint to report “Consumer Control” are rare and may cause issues with certain KVM switches.
 
-For this reason, when the report protocol is set via a SetProtocol request (as is the case with macOS), NKRO is enabled; reporting via the 6KRO USB endpoint is disabled, and NKRO reports are sent via the same USB endpoint as Consumer Control. We are banking on the assumption that KVM switches that go to the trouble of issuing a SetProtocol request will not experience issues with NKRO.
+For this reason, when the report protocol is set via a SetProtocol request (as is the case with macOS), NKRO is enabled; reporting via the 6KRO USB endpoint is disabled, and NKRO reports are sent via the same USB endpoint as Consumer Control. I am banking on the assumption that KVM switches that go to the trouble of issuing a SetProtocol request will not experience issues with NKRO.
 
 On KVM switches that do not send a SetProtocol request, the system operates in 6KRO mode, so the globe key keyboard shortcut will not work. To enable NKRO, assign a key such as `MAGIC_HOST_NKRO` in Vial and press it. However, please note that your KVM switch may not support NKRO.
 
@@ -30,7 +30,7 @@ Windows does not send SetProtocol requests, so it operates in 6KRO mode. To enab
 
 ## Firmware for KVM Switches
 
-Some KVM switches (such as TES Smart) experience issues when the Raw HID USB endpoint used by VIA or Vial is present. For this reason, we provide firmware for KVM switches with Raw HID disabled. When building, please edit `keyboards/yonju/rukes.mk`. Additionally, within the codebase, firmware intended for KVM switches is identified by the absence of the `RAW_ENABLE` macro.
+Some KVM switches (such as TES Smart) experience issues when the Raw HID USB endpoint used by VIA or Vial is present. For this reason, I provide firmware for KVM switches with Raw HID disabled. When building, please edit `keyboards/yonju/rukes.mk`. Additionally, within the codebase, firmware intended for KVM switches is identified by the absence of the `RAW_ENABLE` macro.
 
 Since Vial cannot be used with KVM switch firmware, mouse keys, NKRO, joystick buttons, Mac Globe key keyboard shortcuts, and other features will also be unavailable.
 
