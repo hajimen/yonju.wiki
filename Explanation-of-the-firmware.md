@@ -1,7 +1,5 @@
 The Yonju firmware is a fork of [vial-qmk](https://github.com/vial-kb/vial-qmk). To build it, run `make yonju:vial`. The following sections explain the changes made from vial-qmk.
 
-## Features from Nanaju
-
 The Yonju firmware is directly derived from the [Nanaju](https://www.etsy.com/listing/4513075235/pc-keyboard-nanaju) firmware. Therefore, the repository is the same as that for the Nanaju firmware, but the branch is named “yonju.” The repository: https://github.com/hajimen/nanaju-vial-qmk/tree/yonju
 
 ## One-Shot Layer Key Behavior
