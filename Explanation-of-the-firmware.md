@@ -2,6 +2,12 @@ The Yonju firmware is a fork of [vial-qmk](https://github.com/vial-kb/vial-qmk).
 
 The Yonju firmware is directly derived from the [Nanaju](https://www.etsy.com/listing/4513075235/pc-keyboard-nanaju) firmware. Therefore, the repository is the same as that for the Nanaju firmware, but the branch is named “yonju.” The repository: https://github.com/hajimen/nanaju-vial-qmk/tree/yonju
 
+## How to overwrite the firmware
+
+Download a ZIP file from (https://github.com/hajimen/yonju/releases). Launch the [QMK Toolbox](https://qmk.fm/toolbox).
+
+First, disconnect the Yonju’s USB cable, then reconnect it while holding down the Esc key. If everything works properly, the QMK Toolbox screen will display `STM32 DFU device connected` in yellow text. Once this appears, open the firmware file in QMK Toolbox and click the Flash button.
+
 ## One-Shot Layer Key Behavior
 
 In QMK or vial-qmk, it is problematic to activate a layer via a One Shot Layer key when pressing an arrow key. This is because One Shot mode does not support the “hold down the key” action.
